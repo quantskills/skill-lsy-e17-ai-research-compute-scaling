@@ -14,6 +14,8 @@
 ---
 <!-- LIANGSHUYUAN:BADGE:END -->
 
+简体中文 | [English](README.en.md)
+
 # AI研究追加计算预算的边际收益与停止规则研究
 
 > 原题：AI研究追加计算是否物有所值 · 任务编号 `TS2026102003F8DD`　平台 EVO　难度 D=0.75　交付版本 **v4.1（双轨对照版，对标官方参考包查缺补漏）**
@@ -161,3 +163,14 @@ python scripts/review_pack.py --result runs/evo_real_v2/result.json
 | 文档 | 10 | README/SOP/SKILL/CHANGELOG/证据包 |
 
 积分 = round(Q × D × V)（**自评口径，最终以官方评审为准**；D 为题目难度系数，由官方给定，本项目不擅自定义分值公式）。
+
+## 风险边界、社区声明与开源协议
+
+- **数据来源**：Frozen evaluation task suites (`data/evalset_t1.json`–`t3.json`, `real_snapshot.json`) and live LLM gateway usage logs collected via user-supplied PandaAI/llmx credentials.
+- **核心假设**：Deterministic rule graders reflect task research quality and token pricing proxies marginal compute cost consistently across budget tiers.
+- **关键参数**：Budget tiers (B0–B4), marginal gain stopping threshold (θ=0.02), model gateway settings, and evaluation split definitions.
+- **适用限制**：Stopping thresholds calibrated on one model family or task distribution may shift when underlying LLM capabilities or pricing change.
+- **风险边界**：Research workflow cost-benefit auditing tool only; never stores API credentials in the repository and makes no trading recommendations.
+- **非投资建议声明**：本仓库内容仅用于量化研究与教育学习，**不构成任何投资建议**、交易要约或收益承诺；历史回测与样本研究不代表未来表现。
+- **社区项目状态**：本项目由量枢院（PandaAI 生态下的 AI 量化研究共创社区，非 QuantSkills 下属机构）成员 **logan** 共创贡献，属于 QuantSkills 社区项目（Community Project），未宣称获得 QuantSkills 官方认证或背书。
+- **开源协议**：本项目采用 [GNU GPL-3.0-only](LICENSE) 开源协议。
